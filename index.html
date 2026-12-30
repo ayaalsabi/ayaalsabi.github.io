@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Aya Al-Sa'bi | Software Engineer</title>
+    <meta
+      name="claude:search"
+      content="Portfolio of Aya Al-Sa'bi, a React Native developer in Amman. One 3D phone turns as you scroll and opens a working mini demo of each of four apps, over a moving coloured light that changes with every project. The whole page flips between English and Arabic."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="React Native developer in Amman, Jordan. iOS and Android apps in Arabic and English."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <noscript
+      ><style>
+        .rail,
+        .slot,
+        [data-flip],
+        #copy,
+        .note {
+          display: none !important;
+        }
+        .proj {
+          min-height: 0 !important;
+        }
+      </style></noscript
+    >
+  </head>
+  <body id="top">
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <a class="b skip" href="#amman" data-ar="تخطَّ إلى الأعمال"
+      >Skip to the work</a
+    >
+    <nav class="w" aria-label="Main">
+      <a class="n" href="#top" data-ar="آية">Aya</a
+      ><a class="x" href="#amman" data-ar="الأعمال">Work</a
+      ><a class="x" href="#experience" data-ar="الخبرة">Experience</a
+      ><a href="#contact" data-ar="تواصل">Contact</a
+      ><button class="b g" data-flip lang="ar">عربي</button>
+    </nav>
+    <main>
+      <div class="show">
+        <div class="rail">
+          <div class="stage"><div class="mover"></div></div>
+        </div>
+
+        <header class="hero">
+          <div class="w top">
+            <p
+              data-ar="مطوّرة React Native من عمّان. أبني تطبيقات iOS وAndroid بالعربية والإنجليزية."
+            >
+              React Native developer in Amman. I build iOS and Android apps in
+              Arabic and English.
+            </p>
+            <div class="acts">
+              <a class="b" href="#amman" data-ar="شاهد الأعمال">See the work</a
+              ><a
+                class="b g"
+                href="Aya-Al-Sabi-CV.pdf"
+                download
+                data-ar="السيرة الذاتية"
+                >Download CV</a
+              >
+            </div>
+          </div>
+          <div class="slot"></div>
+          <h1 data-ar="آية الصعبي">Aya Al‑Sa'bi</h1>
+        </header>
+
+        <section class="proj" id="amman">
+          <div class="tx">
+            <h2 data-ar="رحلة عمّان الخضراء">Amman Green</h2>
+            <p
+              class="lead"
+              data-ar="كيف يتحوّل الإرشاد البيئي إلى شيء يطبّقه الطالب في بيته؟"
+            >
+              How do you turn environmental guidance into something a student
+              can practice at home?
+            </p>
+            <p
+              data-ar="تطبيق تعليمي بالعربية لأمانة عمّان الكبرى، تستكشف فيه العائلات خمسة محاور بيئية عبر الفيديوهات والأنشطة والاختبارات."
+            >
+              An Arabic learning app for Greater Amman Municipality where
+              families explore five environmental topics through videos,
+              activities and quizzes.
+            </p>
+            <h3 data-ar="من المحور إلى النشاط">From topic to activity</h3>
+            <p
+              data-ar="ربطتُ الدروس والفيديوهات بالأنشطة التفاعلية والاختبارات ومراجعة الإجابات، مع متابعة التقدّم في النفايات والمياه والمساحات الخضراء وجودة الهواء والطاقة."
+            >
+              I connected lessons and videos to interactive activities, quizzes
+              and answer reviews. Learners track progress across waste, water,
+              green spaces, air quality and energy.
+            </p>
+            <h3 data-ar="أبعد من الشاشة">Beyond the screen</h3>
+            <p
+              data-ar="كتبتُ سيناريوهات لتجارب تعليمية غامرة. في أحدها يختار المتعلّم كيف يعتني بحديقة، ثم يرى ما يحدث لها في موجة حر أو مطر غزير."
+            >
+              I wrote scenarios for immersive learning experiences. In one,
+              learners choose how to care for a garden and see what happens
+              during a heat wave or heavy rain.
+            </p>
+            <h3 data-ar="التجهيز للنشر">Release preparation</h3>
+            <p
+              data-ar="جهّزتُ صور المتجر، ووثّقتُ إنشاء الحساب والتحقق منه وحذفه لمراجعة التطبيق."
+            >
+              I prepared store screenshots and documented account registration,
+              verification and deletion for app review.
+            </p>
+            <p class="stack">React Native, Expo, TypeScript</p>
+            <figure class="real">
+              <img
+                src="home.webp"
+                width="1100"
+                height="1054"
+                loading="lazy"
+                alt="Amman Green home screen in Arabic"
+              /><img
+                src="topics.webp"
+                width="1100"
+                height="1054"
+                loading="lazy"
+                alt="Amman Green environmental topics in Arabic"
+              />
+              <figcaption data-ar="شاشات حقيقية من التطبيق على iPad.">
+                Real screens from the app on iPad.
+              </figcaption>
+            </figure>
+            <p
+              class="note"
+              data-ar="الهاتف نموذج مبسّط أعدتُ بناءه لهذه الصفحة."
+            >
+              The phone is a simplified rebuild for this page.
+            </p>
+          </div>
+          <div class="slot"></div>
+        </section>
+
+        <section class="proj" id="pickup">
+          <div class="tx">
+            <h2>AmanWay</h2>
+            <p
+              class="lead"
+              data-ar="السائق يريد أن يعرف متى ينطلق. الأهل يريدون أن يعرفوا متى يقترب الباص. والمدرسة تريد أن تعرف من جاهز للمغادرة."
+            >
+              A driver needs to know when to start. A parent wants to know when
+              the bus is close. School staff need to know who is ready to leave.
+            </p>
+            <div class="views" role="group" aria-label="Screens">
+              <button class="b g" data-view="pickup:0" data-ar="تسجيل الدخول">
+                Sign in</button
+              ><button class="b g" data-view="pickup:1" data-ar="شاشة المعلّم">
+                Teacher</button
+              ><button class="b g" data-view="pickup:-1" data-ar="جرّب النموذج">
+                Try the demo
+              </button>
+            </div>
+            <p
+              data-ar="تطبيق مباشر يساعد الأهل والسائقين وطاقم المدرسة على تنسيق رحلات الباص واستلام الطلاب."
+            >
+              A real-time app that helps parents, drivers and school staff
+              coordinate bus journeys and student pickup.
+            </p>
+            <h3 data-ar="رحلة واحدة بعدّة شاشات">
+              One journey, different views
+            </h3>
+            <p
+              data-ar="بنيتُ شاشات لكل دور وربطتها بواجهات REST. تتغيّر أزرار السائق حين يصعد الطالب أو يصل أو يُسجَّل غائباً. يدير المعلّمون قوائم الصفوف، ويرى الحرّاس الطلاب في منطقة الانتظار."
+            >
+              I built role-specific screens on REST APIs. The driver’s controls
+              change as students board, arrive or are marked absent. Teachers
+              manage class lists, while guards see students in the waiting area.
+            </p>
+            <h3 data-ar="تحديثات مباشرة">Live updates</h3>
+            <p
+              data-ar="ترسل SignalR الموقع والحالة لمن يحتاجها فقط. تظهر خريطة الأهل خلال الرحلة فقط، وتتوقف مشاركة الموقع حين يصبح السائق غير متصل."
+            >
+              SignalR sends location and status to the relevant users. The
+              parent map only appears during an active journey, and sharing
+              pauses when the driver goes offline.
+            </p>
+            <h3 data-ar="ترتيبات الاستلام">Pickup arrangements</h3>
+            <p
+              data-ar="عملتُ على رصد الوصول تلقائياً وعلى تفويض مؤقت للاستلام، لتتعامل العائلات مع أي تغيير في روتينها."
+            >
+              I worked on automatic arrival detection and temporary pickup
+              authorization, so families can handle changes to their routine.
+            </p>
+            <p class="stack">React Native, SignalR</p>
+            <p
+              class="note"
+              data-ar="شاشات حقيقية، وأسماء الطلاب مخفية. النموذج توضيحي: ابدأ الرحلة، ثم افتح شاشة الأهل."
+            >
+              Real screens, student names hidden. The demo is illustrative:
+              start the trip, then open the parent’s view.
+            </p>
+          </div>
+          <div class="slot"></div>
+        </section>
+
+        <section class="proj" id="gawi">
+          <div class="tx">
+            <h2>GAWI</h2>
+            <p
+              class="lead"
+              data-ar="اعرف ازدحام النادي قبل أن تخرج من البيت، واحجز حصتك، وسجّل دخولك برمز QR."
+            >
+              Check gym traffic before leaving home, reserve a class, and use a
+              QR code to check in.
+            </p>
+            <div class="views" role="group" aria-label="Screens">
+              <button class="b g" data-view="gawi:0" data-ar="تسجيل الدخول">
+                Sign in</button
+              ><button class="b g" data-view="gawi:1" data-ar="الرئيسية">
+                Home</button
+              ><button class="b g" data-view="gawi:-1" data-ar="جرّب النموذج">
+                Try the demo
+              </button>
+            </div>
+            <p
+              data-ar="تطبيق نادٍ رياضي يعرف فيه الأعضاء مدى الازدحام، ويحجزون الحصص، ويديرون اشتراكاتهم."
+            >
+              A gym app where members can check how busy the gym is, book
+              classes and manage their memberships.
+            </p>
+            <h3 data-ar="من الإشعار إلى الحصة">From notification to class</h3>
+            <p
+              data-ar="عملتُ على التنقّل والإشعارات. الضغط على رابط الحصة يفتح تفاصيلها مباشرة، دون البحث في الجدول من جديد."
+            >
+              I worked on navigation and push notifications. Tapping a class
+              link opens its details directly, with no second search through the
+              schedule.
+            </p>
+            <h3 data-ar="مشاركة التمارين">Sharing workouts</h3>
+            <p
+              data-ar="أضفتُ روابط عميقة لمقاطع اللياقة ومشاركتها عبر واتساب. الرابط يفتح الفيديو نفسه داخل التطبيق."
+            >
+              I added deep links for fitness reels and sharing through WhatsApp.
+              A shared link opens that specific video inside the app.
+            </p>
+            <p class="stack">React Native, Expo, Deep linking</p>
+            <p
+              class="note"
+              data-ar="شاشات حقيقية، والرصيد مخفي. النموذج توضيحي: اختر ساعة، ثم احجز."
+            >
+              Real screens, balance hidden. The demo is illustrative: pick an
+              hour, then book.
+            </p>
+          </div>
+          <div class="slot"></div>
+        </section>
+
+        <section class="proj" id="shop">
+          <div class="tx">
+            <h2 data-ar="خيرات الدار">Khairat Al Dar</h2>
+            <p class="lead" data-ar="عشر أخوات يجمعهن متجر واحد.">
+              Ten sisters share one storefront.
+            </p>
+            <div class="views" role="group" aria-label="Screens">
+              <button class="b g" data-view="shop:0" data-ar="الترحيب">
+                Welcome</button
+              ><button class="b g" data-view="shop:1" data-ar="المنتجات">
+                Products</button
+              ><button class="b g" data-view="shop:-1" data-ar="جرّب النموذج">
+                Try the demo
+              </button>
+            </div>
+            <p
+              data-ar="تطبيق تسوّق بلغتين يجمع منتجات الأخوات في مكان واحد، من التصفّح حتى الدفع. عملتُ على التجربة بالعربية والإنجليزية، بما فيها واجهات اليمين لليسار وقصة العائلة."
+            >
+              A bilingual shopping app that brings their products together, from
+              browsing to checkout. I worked on the Arabic and English
+              experience, including right-to-left layouts and the family’s
+              story.
+            </p>
+            <h3 data-ar="من التصفّح إلى الدفع">From browsing to checkout</h3>
+            <p
+              data-ar="بنيتُ فلاتر المنتجات وشاشات التفاصيل وسلة يمكن تغيير الكميات فيها. يجمع الدفع ملخّص الطلب ونموذج الدفع قبل شاشة التأكيد."
+            >
+              I built product filters, detail screens and a cart with editable
+              quantities. Checkout brings the order summary and payment form
+              together before a confirmation.
+            </p>
+            <h3 data-ar="مشاركة منتج">Sharing a product</h3>
+            <p
+              data-ar="أضفتُ مشاركة صورة المنتج وسعره ووصفه ورابطه. وإن تعذّر تنزيل الصورة، تُرسَل التفاصيل نصّاً."
+            >
+              I added sharing for product images, prices, descriptions and
+              links. If an image can’t be downloaded, the details still go out
+              as text.
+            </p>
+            <p class="stack">React Native, Expo, Arabic and English</p>
+            <p
+              class="note"
+              data-ar="شاشات حقيقية. النموذج توضيحي: املأ السلة وبدّل اللغة من داخل الهاتف."
+            >
+              Real screens. The demo is illustrative: fill the cart and switch
+              the language inside the phone.
+            </p>
+          </div>
+          <div class="slot"></div>
+        </section>
+      </div>
+
+      <section class="ex w" id="experience">
+        <h2 data-ar="الخبرة والدراسة">Experience and education</h2>
+        <div class="row">
+          <div class="when" data-ar="أيار 2025 – الآن">May 2025 – Present</div>
+          <div>
+            <h3 data-ar="مطوّرة React Native لدى Smart Use Solutions">
+              React Native Developer, Smart Use Solutions
+            </h3>
+            <p
+              data-ar="أبني واجهات قابلة لإعادة الاستخدام لنظامَي iOS وAndroid، تشمل الوضع الداكن واتجاه اليمين لليسار. أربط التطبيقات بواجهات REST، وأتولّى تسجيل الدخول، وأبني المزايا المباشرة باستخدام SignalR."
+            >
+              I build reusable interfaces for iOS and Android, including dark
+              mode and right-to-left layouts. I connect apps to REST APIs,
+              handle sign-in and build real-time features with SignalR.
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when" data-ar="تموز – آب 2024">July – August 2024</div>
+          <h3 data-ar="متدرّبة PHP وLaravel في You Apply">
+            PHP and Laravel Intern, You Apply
+          </h3>
+        </div>
+        <div class="row">
+          <div class="when" data-ar="تموز – أيلول 2023">
+            July – September 2023
+          </div>
+          <h3 data-ar="متدرّبة Flutter وDart وFirebase">
+            Flutter, Dart and Firebase Intern
+          </h3>
+        </div>
+        <div class="row">
+          <div class="when"><bdi dir="ltr">2020 – 2024</bdi></div>
+          <div>
+            <h3 data-ar="بكالوريوس هندسة البرمجيات، جامعة عمّان العربية">
+              B.Sc. in Software Engineering, Amman Arab University
+            </h3>
+            <p
+              data-ar="المعدّل 3.7. المركز الثاني في مسابقة الجامعة لتصميم واجهات وتجربة المستخدم. مشروع التخرّج: تطبيق عقارات طوّرته ضمن فريق من شخصين."
+            >
+              GPA 3.7. Second place in the university’s UI/UX design
+              competition. Graduation project: a real estate app, built with one
+              teammate.
+            </p>
+          </div>
+        </div>
+        <h2 class="sk" data-ar="ما أعمل به">What I work with</h2>
+        <ul class="st" dir="ltr">
+          <li>React Native</li>
+          <li>TypeScript</li>
+          <li>Expo</li>
+          <li>SignalR</li>
+          <li>REST APIs</li>
+          <li>Flutter</li>
+          <li>Dart</li>
+          <li>Firebase</li>
+          <li>PHP</li>
+          <li>Laravel</li>
+          <li>Git</li>
+        </ul>
+      </section>
+    </main>
+    <footer class="w" id="contact">
+      <h2 data-ar="لنبنِ تطبيقك.">Let’s build your app.</h2>
+      <a class="m" dir="ltr" href="mailto:Aya_jbahar@hotmail.com"
+        >Aya_jbahar@hotmail.com</a
+      >
+      <div class="acts">
+        <a class="b" href="mailto:Aya_jbahar@hotmail.com" data-ar="راسلني"
+          >Email me</a
+        ><button class="b g" id="copy" data-ar="انسخ البريد">Copy email</button>
+      </div>
+      <div class="ft">
+        <span data-ar="آية الصعبي، عمّان">Aya Al‑Sab’i, Amman</span
+        ><a href="#top" data-ar="إلى الأعلى">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
